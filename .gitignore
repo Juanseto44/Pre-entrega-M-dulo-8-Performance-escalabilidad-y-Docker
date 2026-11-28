@@ -1,0 +1,23 @@
+.env
+node_modules
+
+# Archivos de log generados por la aplicación (la carpeta se conserva con .gitkeep)
+logs/*
+!logs/.gitkeep
+
+
+# Archivos subidos por los usuarios (y los de los tests): NO van al repositorio
+uploads/
+uploads-test/
+
+# Variables de entorno reales (contienen datos sensibles). Solo se suben los archivos *.example
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Cobertura de tests y archivos temporales
+coverage/
+.nyc_output/
+*.tmp
+.DS_Store

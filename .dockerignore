@@ -1,0 +1,35 @@
+# Lo que NO debe entrar a la imagen de Docker (por tamaño o por seguridad)
+
+# Dependencias: se instalan dentro de la imagen con npm ci
+node_modules
+
+# Variables de entorno y secretos (se pasan al ejecutar el contenedor, nunca dentro de la imagen)
+.env
+.env.*
+
+# Control de versiones
+.git
+.gitignore
+
+# Logs y archivos subidos generados al desarrollar
+logs
+uploads
+uploads-test
+
+# Tests, cobertura y configuración de tests (la imagen es de producción)
+tests
+coverage
+.nyc_output
+.mocharc.json
+
+# Docker y documentación
+Dockerfile
+.dockerignore
+README.md
+
+# Archivos temporales y del sistema / editor
+*.log
+*.tmp
+.DS_Store
+.vscode
+.idea
